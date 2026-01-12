@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #222;
+}
+
+.navbar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 16px 40px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-weight: bold;
+  color: #ff7a00;
+}
+
+.search {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  margin-left: 16px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 60px 40px;
+  gap: 40px;
+}
+
+.hero img {
+  width: 45%;
+  border-radius: 16px;
+}
+
+.badge {
+  background: #fff3e6;
+  color: #ff7a00;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 16px 0;
+}
+
+.hero-actions {
+  margin-top: 20px;
+}
+
+.btn-primary {
+  background: #ff7a00;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #ddd;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-left: 12px;
+}
+
+.stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.section {
+  padding: 60px 40px;
+}
+
+.gray {
+  background: #f9fafb;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+}
+
+.categories {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.card {
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+
+.steps {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.step span {
+  background: #ff7a00;
+  color: white;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.services {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.service-card {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.service-card img {
+  width: 100%;
+}
+
+.service-card button {
+  background: #ff7a00;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin: 16px;
+  border-radius: 8px;
+}
+
+.testimonials {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.testimonial {
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+
+footer {
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 22px;
+}
+
+.logo-main {
+  font-weight: 900;
+  color: #ff7a00;
+}
+
+.logo-sub {
+  font-weight: 600;
+  color: #ff9f45;
+}
